@@ -5,9 +5,6 @@
   vars_files:
     - ../../vars.yml
 
-  vars:
-    samba_shared_folder: "{{ data_root }}/shared"
-
   handlers:
     - name: Restart SMB
       ansible.builtin.service:
@@ -17,7 +14,7 @@
   tasks:
     - name: Create data folder
       ansible.builtin.file:
-        path: "{{ data_root }}"
+        path: "{{ samba_root }}"
         state: directory
         owner: root
         group: root
@@ -33,7 +30,7 @@
 
     - name: Create user folders
       ansible.builtin.file:
-        path: "{{ data_root }}/{{ item.name }}"
+        path: "{{ samba_root }}/{{ item.name }}"
         state: directory
         owner: "{{ item.name }}"
         group: "{{ item.name }}"

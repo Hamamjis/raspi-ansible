@@ -42,7 +42,7 @@
 {% for user in users%}
 
 [{{ user.name }}]
-  path = {{ data_root }}/{{ user.name }}
+  path = {{ samba_root }}/{{ user.name }}
   browsable = yes
   writable = yes
   valid users = {{ user.name }}

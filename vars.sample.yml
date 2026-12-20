@@ -2,10 +2,11 @@ system_timezone: Asia/Beirut
 
 data_root: /data
 docker_root: /home/{{ ansible_user }}/docker
+
 samba_root: "{{ data_root }}/samba"
 samba_shared_folder: "{{ samba_root }}/shared"
 immich_data_root: "{{ data_root }}/immich"
-motioneye_recordings_root: "{{ data_root }}/MotionEye"
+motioneye_recordings_root: "{{ data_root }}/motioneye"
 ariang_downloads_root: "{{ samba_shared_folder }}/Downloads"
 immich_external_library: "{{ samba_shared_folder }}/Photos"
 

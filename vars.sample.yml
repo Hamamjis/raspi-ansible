@@ -1,14 +1,14 @@
 system_timezone: Asia/Beirut
 
-data_root: /data
 docker_root: /home/{{ ansible_user }}/docker
+data_1_root: /data_1
+data_2_root: /data_2
 
-samba_root: "{{ data_root }}/samba"
+samba_root: "{{ data_1_root }}/samba"
 samba_shared_folder: "{{ samba_root }}/shared"
-immich_data_root: "{{ data_root }}/immich"
-motioneye_recordings_root: "{{ data_root }}/motioneye"
+motioneye_recordings_root: "{{ data_1_root }}/motioneye"
 ariang_downloads_root: "{{ samba_shared_folder }}/Downloads"
-immich_external_library: "{{ samba_shared_folder }}/Photos"
+immich_data_root: "{{ data_2_root }}/immich"
 
 pihole_admin_password: "0000"
 default_user_password: "0000"

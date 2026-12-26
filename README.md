@@ -1,5 +1,19 @@
 # Raspberry Pi Ansible
 
+### Data drives
+
+```text
+/data_1
+├── motioneye/   # MotionEye recordings
+└── samba/       # SMB shares
+
+/data_2
+└── immich/
+    ├── library/             # Immich uploads
+    ├── postgres/            # Immich database
+    └── external_libraries/  # External libraries
+```
+
 ### Requirements
 
 - The target user must have sudo privileges
